@@ -12,4 +12,4 @@ Browse the map to see different social projects marked by category. Click on mar
 npm run dev
 ```
 
-Then open http://localhost:3000
+deployed-link-https://social-map-app-seven.vercel.app
